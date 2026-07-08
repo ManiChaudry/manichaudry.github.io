@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Data Deletion | Papeeta Games</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    line-height:1.8;
+    color:#333;
+    background:#fafafa;
+}
+
+h1{
+    color:#222;
+}
+
+h2{
+    margin-top:40px;
+    color:#111;
+}
+
+a{
+    color:#0a63c9;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+.footer{
+    margin-top:60px;
+    padding-top:20px;
+    border-top:1px solid #ddd;
+    font-size:14px;
+    color:#666;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>User Data Deletion Request</h1>
+
+<p><strong>Last Updated:</strong> July 8, 2026</p>
+
+<p>
+This page applies to <strong>all mobile games published by Papeeta Games</strong>,
+unless otherwise stated.
+</p>
+
+<hr>
+
+<h2>How to Request Data Deletion</h2>
+
+<p>
+If you wish to request deletion of data associated with your use of any
+Papeeta Games application, please contact us by email:
+</p>
+
+<p>
+
+<strong>Email:</strong><br>
+
+<b>papeetagames@gmail.com</b>
+
+</p>
+
+<p>
+To help us process your request more efficiently, please include:
+</p>
+
+<ul>
+
+<li>The name of the game (for example, <em>VoidStrike: Space Shooter</em> or <em>Find the Difference</em>)</li>
+
+<li>Your device platform (Android)</li>
+
+<li>A brief statement requesting deletion of your data</li>
+
+</ul>
+
+<hr>
+
+<h2>How We Process Your Request</h2>
+
+<p>
+After receiving a valid request, we will review it and, where applicable,
+take reasonable steps to delete or anonymize data associated with your use
+of our applications.
+</p>
+
+<p>
+Because our games rely on trusted third-party services,
+certain data is processed by those providers rather than directly by Papeeta Games.
+Where applicable, deletion or anonymization will be handled in accordance
+with the policies and technical capabilities of those providers.
+</p>
+
+<hr>
+
+<h2>Third-Party Services</h2>
+
+<p>
+Our games may use one or more of the following services:
+</p>
+
+<ul>
+
+<li>Google Play Services</li>
+
+<li>Google Play Billing</li>
+
+<li>Google AdMob</li>
+
+<li>Google User Messaging Platform (UMP)</li>
+
+<li>Firebase Analytics</li>
+
+<li>Firebase Crashlytics</li>
+
+<li>Firebase Remote Config</li>
+
+</ul>
+
+<hr>
+
+<h2>Data We Do Not Store</h2>
+
+<p>
+Papeeta Games does not operate user account servers and does not directly
+store personal user profiles, passwords, or payment information.
+</p>
+
+<p>
+All purchases are securely processed by Google Play.
+Payment card information and other financial information are never stored by Papeeta Games.
+</p>
+
+<hr>
+
+<h2>Data Retention</h2>
+
+<p>
+Some information may be retained for a limited period where required for:
+</p>
+
+<ul>
+
+<li>Legal obligations</li>
+
+<li>Fraud prevention</li>
+
+<li>Security purposes</li>
+
+<li>Compliance with applicable laws</li>
+
+<li>Backup and disaster recovery processes maintained by our service providers</li>
+
+</ul>
+
+<hr>
+
+<h2>Your Privacy Rights</h2>
+
+<p>
+Depending on your country or region, you may have rights regarding access,
+correction, deletion, or restriction of the processing of your personal information,
+subject to applicable laws.
+</p>
+
+<p>
+We will review all valid requests and, where applicable,
+work with our third-party service providers to process them in accordance
+with applicable laws and their privacy policies.
+</p>
+
+<hr>
+
+<h2>Contact Us</h2>
+
+<p>
+If you have any questions regarding this page or wish to request deletion
+of your data, please contact us:
+</p>
+
+<p>
+
+<strong>Papeeta Games</strong><br><br>
+
+Email:<br>
+
+<b>papeetagames@gmail.com</b>
+
+</p>
+
+<div class="footer">
+
+© 2026 Papeeta Games. All rights reserved.
+
+</div>
+
+</body>
+
+</html>
